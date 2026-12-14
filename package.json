@@ -28,7 +28,7 @@
     "swr": "^2.5.1"
   },
   "devDependencies": {
-    "@rspack/cli": "2.3.5",
+    "@rspack/cli": "2.3.7",
     "@rspack/dev-server": "2.2.3",
     "@rspack/plugin-react-refresh": "2.0.3",
     "@swc/core": "1.16.22",
