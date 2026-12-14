@@ -4,10 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    groups:
-      react-on-rails:
-        patterns:
-          - "react_on_rails*"
 
   - package-ecosystem: "npm"
     directory: "/"
@@ -20,9 +16,6 @@ updates:
           - "react-dom"
           - "@types/react"
           - "@types/react-dom"
-      react-on-rails:
-        patterns:
-          - "react-on-rails*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
