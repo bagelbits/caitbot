@@ -20,7 +20,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-on-rails": "17.3.0",
-    "rspack-manifest-plugin": "5.2.3",
+    "rspack-manifest-plugin": "5.3.0",
     "sass": "^1.109.0",
     "sass-loader": "^17.1.1",
     "shakapacker": "10.3.2",
