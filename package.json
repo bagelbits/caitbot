@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@rspack/cli": "2.3.7",
-    "@rspack/dev-server": "2.2.3",
+    "@rspack/dev-server": "2.2.4",
     "@rspack/plugin-react-refresh": "2.0.4",
     "@swc/core": "1.16.31",
     "@types/react": "^19.3.4",
